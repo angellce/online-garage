@@ -2,8 +2,6 @@
 
 A web shop for a second-hand clothing store that used to sell through Instagram messages. Every piece is unique, so the shop reserves it for 15 minutes while the buyer decides.
 
-University project for *Systems Analysis and Design* (Анализа и дизајн на информациски системи), FINKI, Skopje, by Angela Cvetkovska (233039).
-
 ![Cart and recommendation, web and phone](docs/shop.png)
 ![Delivery and payment, web and phone](docs/checkout.png)
 

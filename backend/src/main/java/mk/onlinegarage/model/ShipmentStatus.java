@@ -1,0 +1,3 @@
+package mk.onlinegarage.model;
+
+public enum ShipmentStatus { CREATED, PICKED_UP, IN_TRANSIT, OUT_FOR_DELIVERY, FAILED_ATTEMPT, DELIVERED, RETURNING, RETURNED, CANCELLED }

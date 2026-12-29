@@ -1,0 +1,18 @@
+server:
+  port: ${PORT:8080}
+spring:
+  jpa:
+    open-in-view: false
+    hibernate.ddl-auto: validate
+    properties.hibernate.jdbc.time_zone: UTC
+  datasource.hikari.maximum-pool-size: 5
+app:
+  # Accepts the connection string exactly as Neon shows it: postgresql://user:password@host/db?sslmode=require
+  database-url: ${DATABASE_URL}
+  jwt-secret: ${JWT_SECRET}
+  secure-cookies: ${SECURE_COOKIES:true}
+  demo-buyer-password: ${DEMO_BUYER_PASSWORD}
+  admin-password: ${ADMIN_PASSWORD}
+  reservation-minutes: 15
+  delivery-price: 150
+  free-delivery-from: 1000

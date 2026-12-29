@@ -1,0 +1,6 @@
+app:
+  database-url: ${TEST_DATABASE_URL:postgresql://garage:garage@localhost:5432/online_garage_test}
+  jwt-secret: only-for-tests-only-for-tests-only-for-tests
+  secure-cookies: false
+  demo-buyer-password: marija-test
+  admin-password: admin-test
